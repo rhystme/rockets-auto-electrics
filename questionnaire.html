@@ -190,6 +190,15 @@
             <label class="q-label">Anything you DON'T do (and we should NOT list)?</label>
             <textarea name="services_avoid" class="q-textarea" placeholder="e.g. we don't touch hybrids / EVs / EVs high-voltage work."></textarea>
           </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you back your work with a warranty?</label>
+            <label class="q-option"><input type="radio" name="warranty" value="None" /><span class="q-option-text">No formal warranty</span></label>
+            <label class="q-option"><input type="radio" name="warranty" value="3 months" /><span class="q-option-text">3 months</span></label>
+            <label class="q-option"><input type="radio" name="warranty" value="6 months" /><span class="q-option-text">6 months</span></label>
+            <label class="q-option"><input type="radio" name="warranty" value="12 months" /><span class="q-option-text">12 months — bumper to bumper</span></label>
+            <label class="q-option"><input type="radio" name="warranty" value="Depends" /><span class="q-option-text">Depends on the part / manufacturer's warranty</span></label>
+          </div>
         </div>
 
         <!-- =================================================================
@@ -278,6 +287,23 @@
             <label class="q-option"><input type="radio" name="has_workshop" value="Workshop only" /><span class="q-option-text">Workshop only — no mobile</span></label>
           </div>
           <div class="q-fieldset">
+            <label class="q-label">How quick can you usually get to someone?</label>
+            <span class="q-help">Honest answer — sets the right expectation on the site.</span>
+            <label class="q-option"><input type="radio" name="response_time" value="Same day" /><span class="q-option-text">Same day for most jobs</span></label>
+            <label class="q-option"><input type="radio" name="response_time" value="24-48 hours" /><span class="q-option-text">Within 24–48 hours</span></label>
+            <label class="q-option"><input type="radio" name="response_time" value="2-5 days" /><span class="q-option-text">2–5 days — usually booked out</span></label>
+            <label class="q-option"><input type="radio" name="response_time" value="Depends" /><span class="q-option-text">Totally depends on the job — fair enough</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you take after-hours or emergency callouts?</label>
+            <label class="q-option"><input type="radio" name="after_hours" value="No" /><span class="q-option-text">Nope — 7 to 5, Saturday's the latest</span></label>
+            <label class="q-option"><input type="radio" name="after_hours" value="Existing only" /><span class="q-option-text">Yeah, for existing customers</span></label>
+            <label class="q-option"><input type="radio" name="after_hours" value="Anyone" /><span class="q-option-text">Yeah, anyone who rings</span></label>
+            <label class="q-option"><input type="radio" name="after_hours" value="Breakdowns only" /><span class="q-option-text">Breakdowns only (flat battery, dead alt, that sort of thing)</span></label>
+          </div>
+
+          <div class="q-fieldset">
             <label class="q-label">Anything else about where you work?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
             <textarea name="extra_service_area" class="q-textarea" placeholder="Fire away — nothing's off the table."></textarea>
@@ -345,6 +371,25 @@
             <textarea name="want_more" class="q-textarea" placeholder="e.g. more commercial fleet work, more 4WD accessory installs, etc."></textarea>
           </div>
           <div class="q-fieldset">
+            <label class="q-label">Where do most of your customers come from right now?</label>
+            <span class="q-help">Tick the ones that bring you the most work. Helps us know where to put effort later.</span>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Word of mouth" /><span class="q-option-text">Word of mouth — mates telling mates</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Google search" /><span class="q-option-text">Google search</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Google Maps" /><span class="q-option-text">Google Maps listing</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Facebook" /><span class="q-option-text">Facebook</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Referrals" /><span class="q-option-text">Referrals from other businesses (mechanics, dealers, KickAss mob, etc)</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Repeat" /><span class="q-option-text">Repeat customers</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Ute signage" /><span class="q-option-text">Seeing the ute around town</span></label>
+            <label class="q-option"><input type="checkbox" name="lead_source[]" value="Drop-ins" /><span class="q-option-text">Walk-ins / drop-ins</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Which one is the clear winner?</label>
+            <span class="q-help">If one smashes the rest, name it.</span>
+            <input type="text" name="lead_source_top" class="q-input" placeholder="e.g. word of mouth, or Google" />
+          </div>
+
+          <div class="q-fieldset">
             <label class="q-label">Any other types of customer we should list?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
             <textarea name="extra_customers" class="q-textarea" placeholder="Fire away — nothing's off the table."></textarea>
@@ -377,6 +422,12 @@
             <label class="q-option"><input type="checkbox" name="features[]" value="Blog / tips" /><span class="q-option-text">Blog / auto-electrical tips section</span></label>
             <label class="q-option"><input type="checkbox" name="features[]" value="Products shop" /><span class="q-option-text">Shop / products (batteries, accessories for sale)</span></label>
           </div>
+          <div class="q-fieldset">
+            <label class="q-label">If someone in Caloundra Googles for a sparky, what do you WANT them to type?</label>
+            <span class="q-help">Give us 3 or 4 search terms you'd love to come up for. We'll tune the site to chase them. Think: what you'd type if you were looking for yourself.</span>
+            <textarea name="seo_terms" class="q-textarea" placeholder="e.g. mobile auto electrician Sunshine Coast · A/C regas Caloundra · dual battery installer Noosa · car aircon repair Little Mountain"></textarea>
+          </div>
+
           <div class="q-fieldset">
             <label class="q-label">Any other features you'd want on the site?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
@@ -453,6 +504,21 @@
             <textarea name="testimonials" class="q-textarea"></textarea>
           </div>
           <div class="q-fieldset">
+            <label class="q-label">What are the top few things customers ring up asking?</label>
+            <span class="q-help">Whatever gets asked the most — these become the FAQ section and tell us what to shout about on the front page.</span>
+            <textarea name="top_questions" class="q-textarea" placeholder="e.g. 'Do you come to Mooloolaba?' — 'How much for an A/C regas?' — 'Can you sort my caravan out for a trip?' — 'Can you fit a dual battery for my camping rig?'"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Happy for us to write the wording on the site?</label>
+            <span class="q-help">Service descriptions, FAQ answers, that sort of thing.</span>
+            <label class="q-option"><input type="radio" name="copywriter" value="Us" /><span class="q-option-text">Yeah — you lot handle it</span></label>
+            <label class="q-option"><input type="radio" name="copywriter" value="Shay" /><span class="q-option-text">Shay'll write it</span></label>
+            <label class="q-option"><input type="radio" name="copywriter" value="Rod" /><span class="q-option-text">Rod'll write the service bits, someone else can do the rest</span></label>
+            <label class="q-option"><input type="radio" name="copywriter" value="Together" /><span class="q-option-text">You draft it, we'll tweak it</span></label>
+          </div>
+
+          <div class="q-fieldset">
             <label class="q-label">Anything else about photos, story, or reviews?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
             <textarea name="extra_photos" class="q-textarea" placeholder="Fire away — nothing's off the table."></textarea>
@@ -495,6 +561,19 @@
             <label class="q-option"><input type="radio" name="wants_business_email" value="Later" /><span class="q-option-text">Later — gmail's fine for now</span></label>
           </div>
           <div class="q-fieldset">
+            <label class="q-label">Privacy policy</label>
+            <span class="q-help">The site'll have a contact form collecting names and phone numbers. Aussie law says that needs a privacy policy. Easy fix either way.</span>
+            <label class="q-option"><input type="radio" name="privacy_policy" value="Need one" /><span class="q-option-text">Don't have one — please write a simple one for us</span></label>
+            <label class="q-option"><input type="radio" name="privacy_policy" value="Have one" /><span class="q-option-text">Already got one (paste the URL below)</span></label>
+            <label class="q-option"><input type="radio" name="privacy_policy" value="Unsure" /><span class="q-option-text">Not sure — you sort it out</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Existing privacy policy URL (if you have one)</label>
+            <input type="text" name="privacy_policy_url" class="q-input" placeholder="https://..." />
+          </div>
+
+          <div class="q-fieldset">
             <label class="q-label">Anything else about the domain or email?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
             <textarea name="extra_domain" class="q-textarea" placeholder="Fire away — nothing's off the table."></textarea>
@@ -515,6 +594,20 @@
             <label class="q-option"><input type="checkbox" name="later_features[]" value="Blog" /><span class="q-option-text">Blog / tips section</span></label>
             <label class="q-option"><input type="checkbox" name="later_features[]" value="Email newsletter" /><span class="q-option-text">Email newsletter</span></label>
           </div>
+          <div class="q-fieldset">
+            <label class="q-label">Any deadline for getting this live?</label>
+            <span class="q-help">A/C season kicks off around spring — handy to know if we're aiming for that.</span>
+            <label class="q-option"><input type="radio" name="deadline" value="ASAP" /><span class="q-option-text">ASAP — the sooner the better</span></label>
+            <label class="q-option"><input type="radio" name="deadline" value="Before summer" /><span class="q-option-text">Before summer (Nov–Feb) — peak A/C season</span></label>
+            <label class="q-option"><input type="radio" name="deadline" value="No rush" /><span class="q-option-text">No rush — a few months is fine</span></label>
+            <label class="q-option"><input type="radio" name="deadline" value="Specific date" /><span class="q-option-text">Got a specific date (put it below)</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Specific launch date (if you picked "Got a specific date")</label>
+            <input type="date" name="deadline_date" class="q-input" />
+          </div>
+
           <div class="q-fieldset">
             <label class="q-label">Any other future features or maintenance thoughts?</label>
             <span class="q-help">Add anything we didn't think to ask about here.</span>
