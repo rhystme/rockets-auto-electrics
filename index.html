@@ -117,12 +117,12 @@
   <section class="hero-noise relative overflow-hidden min-h-[100svh] md:min-h-[90vh] flex items-center">
 
     <!-- Hero background: Rod's real ute at Glasshouse Mountains dusk.
-         Mobile shows the left side (sky + mountains, no ute crowding the text).
+         Mobile shifts the image right so the signwriting is visible behind the lower half.
          Desktop shows the full scene with ute on the right. -->
     <div class="absolute inset-0 -z-10">
-      <img src="/assets/hero-ute.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-[30%_center] md:object-right" />
-      <!-- Mobile: dark at top (for headline) and bottom (for trust strip), lighter in middle so mountains + dusk glow show through -->
-      <div class="absolute inset-0 md:hidden" style="background: linear-gradient(to bottom, rgba(15,34,53,0.92) 0%, rgba(15,34,53,0.82) 20%, rgba(15,34,53,0.35) 55%, rgba(15,34,53,0.80) 85%, rgba(15,34,53,0.95) 100%);"></div>
+      <img src="/assets/hero-ute.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-[72%_center] md:object-right" />
+      <!-- Mobile: heavy navy at the top (readable headline), fades way down so ute signage reads clearly in the lower half -->
+      <div class="absolute inset-0 md:hidden" style="background: linear-gradient(to bottom, rgba(15,34,53,0.95) 0%, rgba(15,34,53,0.88) 25%, rgba(15,34,53,0.55) 55%, rgba(15,34,53,0.15) 80%, rgba(15,34,53,0.35) 100%);"></div>
       <!-- Desktop: horizontal gradient, dark on left for text, transparent right for ute -->
       <div class="absolute inset-0 hidden md:block bg-gradient-to-r from-brand-navy via-brand-navy/50 to-transparent"></div>
     </div>
