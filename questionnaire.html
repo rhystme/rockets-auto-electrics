@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rod &amp; Shay — Tell us about Rockets · Website Brief</title>
+  <meta name="description" content="Quick brief for Rod and Shay at Rockets Auto Electrics — helps us build your website right." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/webp" href="/assets/logo-stacked.webp" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-navy':   '#0F2235',
+            'brand-cyan':   '#1FA8E0',
+            'brand-sky':    '#4FC3E8',
+            'brand-amber':  '#FFC21A',
+            'brand-orange': '#F97316',
+            'brand-cream':  '#F8FAFC',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-brand-cream text-slate-900 antialiased">
+
+  <!-- Header -->
+  <header class="bg-brand-navy text-white">
+    <div class="max-w-3xl mx-auto px-6 py-6 flex items-center justify-between">
+      <a href="/"><img src="/assets/logo-horizontal.webp" alt="Rockets Auto Electrics" class="h-12 w-auto" /></a>
+      <span class="text-xs uppercase tracking-widest text-brand-cyan font-semibold hidden sm:inline">Website Brief</span>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 py-10">
+
+    <!-- Intro -->
+    <div id="form-wrap">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-10 mb-6">
+        <p class="text-brand-cyan text-xs uppercase tracking-widest font-semibold mb-2">Hello Rod &amp; Shay</p>
+        <h1 class="text-3xl md:text-4xl font-black text-brand-navy mb-4 leading-tight">
+          A quick brief so we build the right site.
+        </h1>
+        <p class="text-slate-600 text-lg leading-relaxed">
+          About 10 minutes, mostly tick boxes. Nothing's locked in — we'll chat it through once you've had a go.
+          Your answers save as you type, so you can close this and come back later.
+        </p>
+      </div>
+
+      <!-- Progress -->
+      <div class="bg-white rounded-xl border border-slate-200 p-4 mb-6 sticky top-2 z-10 shadow-sm">
+        <div class="flex items-center justify-between mb-2 text-sm">
+          <span id="progress-label" class="font-semibold text-brand-navy">Section 1 of 12</span>
+          <span id="autosave-label" class="q-autosave">Autosave on</span>
+        </div>
+        <div class="q-progress">
+          <div id="progress-fill" class="q-progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form id="questionnaire-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-10">
+
+        <!-- =================================================================
+             SECTION 1 — The basics (pre-filled, just confirm)
+             ================================================================= -->
+        <div class="q-section active" data-section="1">
+          <h2>1. The basics</h2>
+          <p class="q-section-sub">We've filled these in from public info — just fix anything that's wrong.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Legal business name</label>
+            <span class="q-prefilled">Prefilled</span>
+            <input type="text" name="legal_name" class="q-input" value="Rockets Auto Electrics and Air Conditioning Pty Ltd" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="q-fieldset">
+              <label class="q-label">ACN</label>
+              <input type="text" name="acn" class="q-input" value="646 989 826" />
+            </div>
+            <div class="q-fieldset">
+              <label class="q-label">ABN</label>
+              <input type="text" name="abn" class="q-input" value="88 646 989 826" />
+            </div>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Trading name (what customers see)</label>
+            <input type="text" name="trading_name" class="q-input" value="Rockets Auto Electrics &amp; Air Conditioning" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Main phone</label>
+            <input type="tel" name="phone" class="q-input" value="0411 577 599" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Best email for enquiries</label>
+            <input type="email" name="email" class="q-input" value="rocketsautoelectrics599@gmail.com" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Business address (what we show publicly)</label>
+            <span class="q-help">Usually "Little Mountain QLD 4551" is enough — Rod, let us know if you want a full street address or just the suburb.</span>
+            <input type="text" name="address_public" class="q-input" placeholder="e.g. Little Mountain QLD 4551" value="Little Mountain QLD 4551" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Trading hours</label>
+            <input type="text" name="hours" class="q-input" value="Mon – Sat, 7am – 5pm · Closed Sunday" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Who's on the team?</label>
+            <span class="q-help">We know Rod's on the tools and Shay runs the office — anyone else we should mention?</span>
+            <textarea name="team" class="q-textarea" placeholder="Names, roles, anything you want on the About page."></textarea>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 2 — Services
+             ================================================================= -->
+        <div class="q-section" data-section="2">
+          <h2>2. What you do</h2>
+          <p class="q-section-sub">Tick everything that applies. Add anything we've missed at the bottom.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Auto electrical</label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Fault finding &amp; diagnostics" /><span class="q-option-text">Fault finding &amp; diagnostics (scan tool work)</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Alternator repair &amp; replacement" /><span class="q-option-text">Alternator repair &amp; replacement</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Starter motor repair &amp; replacement" /><span class="q-option-text">Starter motor repair &amp; replacement</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Battery supply &amp; fit" /><span class="q-option-text">Battery supply &amp; fit</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Wiring &amp; loom repairs" /><span class="q-option-text">Wiring &amp; loom repairs</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Parasitic draw testing" /><span class="q-option-text">Parasitic draw testing</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Air conditioning</label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="A/C regas" /><span class="q-option-text">A/C regas</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="A/C leak testing" /><span class="q-option-text">A/C leak testing</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Compressor replacement" /><span class="q-option-text">Compressor replacement</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Full A/C service" /><span class="q-option-text">Full A/C service</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">4WD &amp; touring</label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Dual battery systems" /><span class="q-option-text">Dual battery systems</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="DC-DC chargers" /><span class="q-option-text">DC-DC chargers (Redarc, KickAss, etc)</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Solar panel install" /><span class="q-option-text">Solar panel install</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Lithium battery upgrade" /><span class="q-option-text">Lithium battery upgrade</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Driving lights / light bars" /><span class="q-option-text">Driving lights / light bars</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="UHF radio install" /><span class="q-option-text">UHF radio install</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Reverse cameras" /><span class="q-option-text">Reverse cameras</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Electric brake controllers" /><span class="q-option-text">Electric brake controllers (caravans/trailers)</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Trailer wiring" /><span class="q-option-text">Trailer wiring</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Mechanical &amp; other</label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="General mechanical repairs" /><span class="q-option-text">General mechanical repairs</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Cruise control install" /><span class="q-option-text">Cruise control install</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Immobiliser fitting" /><span class="q-option-text">Immobiliser / alarm fitting</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Audio install" /><span class="q-option-text">Audio install</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Truck &amp; heavy vehicle electrics" /><span class="q-option-text">Truck &amp; heavy vehicle electrics</span></label>
+            <label class="q-option"><input type="checkbox" name="services[]" value="Marine electrics" /><span class="q-option-text">Marine electrics</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Anything else you want listed?</label>
+            <textarea name="services_other" class="q-textarea" placeholder="Niche stuff, specialties, anything we missed."></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">What are your 3 most common jobs?</label>
+            <span class="q-help">Tells us what to feature most prominently.</span>
+            <textarea name="top_jobs" class="q-textarea" placeholder="e.g. A/C regas, dual battery installs, diagnostic fault finding…"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Anything you DON'T do (and we should NOT list)?</label>
+            <textarea name="services_avoid" class="q-textarea" placeholder="e.g. we don't touch hybrids / EVs / EVs high-voltage work."></textarea>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 3 — Licences & credentials
+             ================================================================= -->
+        <div class="q-section" data-section="3">
+          <h2>3. Licences &amp; credentials</h2>
+          <p class="q-section-sub">Displaying these properly builds trust — and for air con work they're legally required.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">ARCtick licence number</label>
+            <span class="q-help">Required by law to display if you do A/C gas work. Usually starts with AU followed by digits.</span>
+            <input type="text" name="arctick_number" class="q-input" placeholder="e.g. AU12345" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Queensland restricted electrical licence number</label>
+            <input type="text" name="qld_elec_licence" class="q-input" placeholder="e.g. REL-xxxxx" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Public liability insurance</label>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <input type="text" name="insurance_amount" class="q-input" placeholder="Cover amount (e.g. $20M)" />
+              <input type="text" name="insurance_insurer" class="q-input" placeholder="Insurer" />
+            </div>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Memberships &amp; partnerships</label>
+            <label class="q-option"><input type="checkbox" name="memberships[]" value="RACQ Approved Repairer" /><span class="q-option-text">RACQ Approved Repairer</span></label>
+            <label class="q-option"><input type="checkbox" name="memberships[]" value="MTA Queensland" /><span class="q-option-text">MTA Queensland</span></label>
+            <label class="q-option"><input type="checkbox" name="memberships[]" value="AAAA" /><span class="q-option-text">AAAA (Australian Automotive Aftermarket Association)</span></label>
+            <label class="q-option"><input type="checkbox" name="memberships[]" value="KickAss Approved Installer" /><span class="q-option-text">KickAss Approved Installer</span></label>
+            <label class="q-option"><input type="checkbox" name="memberships[]" value="Redarc Authorised Retailer" /><span class="q-option-text">Redarc Authorised Retailer</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Any other certifications / memberships?</label>
+            <textarea name="other_certs" class="q-textarea" placeholder="Anything else worth displaying."></textarea>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 4 — Service area
+             ================================================================= -->
+        <div class="q-section" data-section="4">
+          <h2>4. Service area</h2>
+          <p class="q-section-sub">Where do you travel, and where's the limit?</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">How far do you normally travel?</label>
+            <label class="q-option"><input type="radio" name="travel_radius" value="Caloundra area only" /><span class="q-option-text">Caloundra / Little Mountain area only (~15km)</span></label>
+            <label class="q-option"><input type="radio" name="travel_radius" value="Sunshine Coast" /><span class="q-option-text">Whole Sunshine Coast (Caloundra to Noosa)</span></label>
+            <label class="q-option"><input type="radio" name="travel_radius" value="Sunshine Coast + hinterland" /><span class="q-option-text">Sunshine Coast + hinterland (Maleny, Mapleton etc)</span></label>
+            <label class="q-option"><input type="radio" name="travel_radius" value="Extended" /><span class="q-option-text">Extended — Gympie in the north, Caboolture in the south</span></label>
+            <label class="q-option"><input type="radio" name="travel_radius" value="Anywhere" /><span class="q-option-text">Anywhere in SE QLD for the right job</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you charge a callout fee?</label>
+            <label class="q-option"><input type="radio" name="callout_fee" value="No" /><span class="q-option-text">No — travel included in the job</span></label>
+            <label class="q-option"><input type="radio" name="callout_fee" value="Yes flat" /><span class="q-option-text">Yes — flat callout fee</span></label>
+            <label class="q-option"><input type="radio" name="callout_fee" value="Yes beyond radius" /><span class="q-option-text">Only beyond a certain radius</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Callout fee details (if any)</label>
+            <input type="text" name="callout_details" class="q-input" placeholder="e.g. $80 callout past 30km radius" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Any areas you won't travel to?</label>
+            <textarea name="no_travel" class="q-textarea" placeholder="e.g. anything north of Gympie is a no-go."></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you also have a workshop customers can come to?</label>
+            <label class="q-option"><input type="radio" name="has_workshop" value="Mobile only" /><span class="q-option-text">Mobile only — we come to them</span></label>
+            <label class="q-option"><input type="radio" name="has_workshop" value="Both" /><span class="q-option-text">Both mobile AND workshop (Little Mountain)</span></label>
+            <label class="q-option"><input type="radio" name="has_workshop" value="Workshop only" /><span class="q-option-text">Workshop only — no mobile</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 5 — Pricing
+             ================================================================= -->
+        <div class="q-section" data-section="5">
+          <h2>5. Pricing</h2>
+          <p class="q-section-sub">How do you want to handle pricing on the site?</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Pricing approach</label>
+            <label class="q-option"><input type="radio" name="pricing_style" value="Call for quote" /><span class="q-option-text">"Call for a quote" only — no prices shown</span></label>
+            <label class="q-option"><input type="radio" name="pricing_style" value="From-price" /><span class="q-option-text">Show "from $X" starting prices for common jobs</span></label>
+            <label class="q-option"><input type="radio" name="pricing_style" value="Fixed-price" /><span class="q-option-text">Show fixed prices for certain jobs (A/C regas, diagnostic etc)</span></label>
+            <label class="q-option"><input type="radio" name="pricing_style" value="Hourly" /><span class="q-option-text">Show our hourly rate</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">If you want prices shown — list them here</label>
+            <textarea name="prices" class="q-textarea" placeholder="e.g.&#10;A/C regas — $220&#10;Diagnostic fee — $110 first hour&#10;Dual battery install — from $550"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Payment methods you accept</label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Cash" /><span class="q-option-text">Cash</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="EFTPOS" /><span class="q-option-text">EFTPOS</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Visa/Mastercard" /><span class="q-option-text">Visa / Mastercard</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Apple Pay" /><span class="q-option-text">Apple Pay</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Google Pay" /><span class="q-option-text">Google Pay</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Bank transfer" /><span class="q-option-text">Bank transfer / EFT</span></label>
+            <label class="q-option"><input type="checkbox" name="payment[]" value="Afterpay" /><span class="q-option-text">Afterpay / Zip</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 6 — Customers
+             ================================================================= -->
+        <div class="q-section" data-section="6">
+          <h2>6. Your customers</h2>
+          <p class="q-section-sub">Helps us talk to the right people on the site.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Who's your typical customer right now?</label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Everyday drivers" /><span class="q-option-text">Everyday drivers (family cars, daily commutes)</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="4WD owners" /><span class="q-option-text">4WD owners &amp; weekend warriors</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Caravan/RV owners" /><span class="q-option-text">Caravan / RV / grey nomads</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Tradies" /><span class="q-option-text">Tradies with work utes / vans</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Commercial fleets" /><span class="q-option-text">Commercial fleets (trucks, delivery vans)</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Retirees" /><span class="q-option-text">Retirees</span></label>
+            <label class="q-option"><input type="checkbox" name="customers[]" value="Marine" /><span class="q-option-text">Boat / marine owners</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Who do you want MORE of?</label>
+            <span class="q-help">We'll tilt the messaging toward attracting these customers.</span>
+            <textarea name="want_more" class="q-textarea" placeholder="e.g. more commercial fleet work, more 4WD accessory installs, etc."></textarea>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 7 — Site functionality
+             ================================================================= -->
+        <div class="q-section" data-section="7">
+          <h2>7. What should the site DO?</h2>
+          <p class="q-section-sub">What happens when someone lands on the page?</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Main thing you want visitors to do</label>
+            <label class="q-option"><input type="radio" name="primary_cta" value="Call" /><span class="q-option-text">Call us — big phone button everywhere</span></label>
+            <label class="q-option"><input type="radio" name="primary_cta" value="Quote form" /><span class="q-option-text">Fill in a quote form</span></label>
+            <label class="q-option"><input type="radio" name="primary_cta" value="Book online" /><span class="q-option-text">Book a job online (calendar)</span></label>
+            <label class="q-option"><input type="radio" name="primary_cta" value="Message" /><span class="q-option-text">Send a text / WhatsApp message</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Features you want included</label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Contact form" /><span class="q-option-text">Contact form (name / phone / message)</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Quote form" /><span class="q-option-text">Quote request form (with vehicle details)</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Online booking calendar" /><span class="q-option-text">Online booking calendar</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Service area map" /><span class="q-option-text">Interactive Sunshine Coast service area map</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Google reviews feed" /><span class="q-option-text">Live Google reviews feed</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Photo gallery" /><span class="q-option-text">Before / after photo gallery</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Blog / tips" /><span class="q-option-text">Blog / auto-electrical tips section</span></label>
+            <label class="q-option"><input type="checkbox" name="features[]" value="Products shop" /><span class="q-option-text">Shop / products (batteries, accessories for sale)</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 8 — Design preferences
+             ================================================================= -->
+        <div class="q-section" data-section="8">
+          <h2>8. Look &amp; feel</h2>
+          <p class="q-section-sub">Helps us pitch the design right.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Tone of voice</label>
+            <label class="q-option"><input type="radio" name="tone" value="Friendly local tradie" /><span class="q-option-text">Friendly local tradie — down to earth, Aussie mates-rates vibe</span></label>
+            <label class="q-option"><input type="radio" name="tone" value="Clean and professional" /><span class="q-option-text">Clean &amp; professional — corporate trust</span></label>
+            <label class="q-option"><input type="radio" name="tone" value="Techy and modern" /><span class="q-option-text">Techy &amp; modern — latest tools, high-tech</span></label>
+            <label class="q-option"><input type="radio" name="tone" value="Rugged 4WD" /><span class="q-option-text">Rugged 4WD / off-road adventure vibe</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Any websites you've seen that you LIKE?</label>
+            <span class="q-help">URLs or business names — we'll have a look.</span>
+            <textarea name="sites_like" class="q-textarea" placeholder="e.g. frankiesautoelectrics.com.au, or 'the ARB website looks great'…"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Any websites you HATE?</label>
+            <textarea name="sites_hate" class="q-textarea" placeholder="Equally useful — tells us what to avoid."></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Brand colours — happy with what's on the ute?</label>
+            <label class="q-option"><input type="radio" name="colours_ok" value="Yes keep as is" /><span class="q-option-text">Yes — match the ute exactly (blues + yellow + navy + white)</span></label>
+            <label class="q-option"><input type="radio" name="colours_ok" value="Mostly but open" /><span class="q-option-text">Mostly — happy to tweak a bit</span></label>
+            <label class="q-option"><input type="radio" name="colours_ok" value="Fresh start" /><span class="q-option-text">Fresh start — I want to change the brand colours</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 9 — Photos &amp; content
+             ================================================================= -->
+        <div class="q-section" data-section="9">
+          <h2>9. Photos &amp; content</h2>
+          <p class="q-section-sub">Real photos kill the "this is an AI site" feel — even phone pics.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Photos you can send us</label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Rod" /><span class="q-option-text">Rod — portrait or leaning on the ute</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Shay" /><span class="q-option-text">Shay — at the desk / on the phone</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Workshop" /><span class="q-option-text">The workshop (even a messy one is good)</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Ute" /><span class="q-option-text">More of the service ute in action</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Jobs in progress" /><span class="q-option-text">Jobs in progress (engine bay, dual battery install etc)</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Before/after" /><span class="q-option-text">Before / after shots</span></label>
+            <label class="q-option"><input type="checkbox" name="photos[]" value="Happy customers" /><span class="q-option-text">Happy customers with their cars (only if they're keen)</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Your "about us" story</label>
+            <span class="q-help">In your own words — how did Rockets start? Why "Rockets"? What makes you different? Don't overthink it.</span>
+            <textarea name="story" class="q-textarea" rows="8" placeholder="Just a few sentences. We can polish it up."></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Customer reviews / testimonials you want featured</label>
+            <span class="q-help">We've pulled your Google ones already — but if you've got any favourites, paste them here.</span>
+            <textarea name="testimonials" class="q-textarea"></textarea>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 10 — Domain &amp; email
+             ================================================================= -->
+        <div class="q-section" data-section="10">
+          <h2>10. Domain &amp; email</h2>
+          <p class="q-section-sub">Where the website lives.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you already own a domain?</label>
+            <label class="q-option"><input type="radio" name="domain_status" value="Yes" /><span class="q-option-text">Yes — I own one</span></label>
+            <label class="q-option"><input type="radio" name="domain_status" value="No register new" /><span class="q-option-text">No — please register one for me</span></label>
+            <label class="q-option"><input type="radio" name="domain_status" value="Unsure" /><span class="q-option-text">Not sure — I'll check</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">If yes, what's the domain?</label>
+            <input type="text" name="domain" class="q-input" placeholder="e.g. rocketsautoelectrics.com.au" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Preferred domain if registering new (first choice)</label>
+            <input type="text" name="domain_new_1" class="q-input" placeholder="e.g. rocketsautoelectrics.com.au" value="rocketsautoelectrics.com.au" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Backup if that's taken</label>
+            <input type="text" name="domain_new_2" class="q-input" placeholder="e.g. rockets-auto.com.au" />
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Do you want a proper business email on the domain?</label>
+            <span class="q-help">e.g. rod@rocketsautoelectrics.com.au instead of the gmail one.</span>
+            <label class="q-option"><input type="radio" name="wants_business_email" value="Yes" /><span class="q-option-text">Yes — set up a proper email</span></label>
+            <label class="q-option"><input type="radio" name="wants_business_email" value="Later" /><span class="q-option-text">Later — gmail's fine for now</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 11 — After launch
+             ================================================================= -->
+        <div class="q-section" data-section="11">
+          <h2>11. After we launch</h2>
+          <p class="q-section-sub">How hands-on do you want to be after it's live?</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">Who'll update the site?</label>
+            <label class="q-option"><input type="radio" name="maintainer" value="You" /><span class="q-option-text">You (Rhys) — just ask when something needs changing</span></label>
+            <label class="q-option"><input type="radio" name="maintainer" value="Rod self" /><span class="q-option-text">Rod / Shay would like to edit it themselves</span></label>
+            <label class="q-option"><input type="radio" name="maintainer" value="Mixed" /><span class="q-option-text">Mix — some bits we edit, some bits you do</span></label>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Features you might want LATER (not at launch)</label>
+            <label class="q-option"><input type="checkbox" name="later_features[]" value="Online booking" /><span class="q-option-text">Online booking calendar</span></label>
+            <label class="q-option"><input type="checkbox" name="later_features[]" value="Products shop" /><span class="q-option-text">Shop for batteries / accessories</span></label>
+            <label class="q-option"><input type="checkbox" name="later_features[]" value="Blog" /><span class="q-option-text">Blog / tips section</span></label>
+            <label class="q-option"><input type="checkbox" name="later_features[]" value="Customer portal" /><span class="q-option-text">Customer portal (service history, invoices)</span></label>
+            <label class="q-option"><input type="checkbox" name="later_features[]" value="Email newsletter" /><span class="q-option-text">Email newsletter</span></label>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             SECTION 12 — Wildcards
+             ================================================================= -->
+        <div class="q-section" data-section="12">
+          <h2>12. Anything else?</h2>
+          <p class="q-section-sub">Stuff I haven't asked but you think matters.</p>
+
+          <div class="q-fieldset">
+            <label class="q-label">What would make this a WIN for you?</label>
+            <span class="q-help">"More phone calls", "looks better than [competitor]", "I can send people here instead of typing it out on Facebook" — whatever success looks like.</span>
+            <textarea name="win" class="q-textarea" rows="4"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Any worries about the site?</label>
+            <textarea name="worries" class="q-textarea"></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Anything else?</label>
+            <textarea name="anything_else" class="q-textarea" rows="4" placeholder="Fire away. Nothing's a silly thing to say."></textarea>
+          </div>
+
+          <div class="q-fieldset">
+            <label class="q-label">Who filled this in?</label>
+            <input type="text" name="filled_by" class="q-input" placeholder="Rod / Shay / both" />
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="flex items-center justify-between mt-10 pt-6 border-t border-slate-200">
+          <button type="button" id="prev-btn" class="btn-secondary">← Back</button>
+          <button type="button" id="next-btn" class="btn-primary">Next →</button>
+          <button type="submit" id="submit-btn" class="btn-primary" style="display:none;">Send to the web team →</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Success screen (hidden until submit) -->
+    <div id="success-screen" style="display:none;" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-10">
+      <div class="q-success">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <h2 class="text-3xl font-black text-brand-navy mb-3">Got it — thanks legends.</h2>
+        <p class="text-slate-600 text-lg mb-6">Your answers are on their way. We'll be in touch in the next couple of days with a draft to look at.</p>
+        <p class="text-slate-500">Got something extra to add? Just shoot us a text on <a href="tel:0411577599" class="text-brand-cyan font-semibold">0411 577 599</a>.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="max-w-3xl mx-auto px-6 py-8 text-center text-sm text-slate-500">
+    © Rockets Auto Electrics &amp; Air Conditioning Pty Ltd · ABN 88 646 989 826
+  </footer>
+
+  <script src="/js/questionnaire.js"></script>
+</body>
+</html>
