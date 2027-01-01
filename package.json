@@ -1,0 +1,13 @@
+{
+  "name": "rockets-auto-electrics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rockets Auto Electrics & Air Conditioning — Sunshine Coast mobile auto electrician (static site)",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

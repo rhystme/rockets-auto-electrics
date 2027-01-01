@@ -1,0 +1,7 @@
+name = "rockets-auto-electrics"
+compatibility_date = "2025-12-01"
+
+# Static site — no Worker code, just serve the files in this directory
+[assets]
+directory = "./"
+not_found_handling = "none"
