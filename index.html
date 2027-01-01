@@ -211,59 +211,70 @@
         </p>
       </div>
 
-      <!-- Scenarios: customer's words in quotes, Rod's plain answer below -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8 md:gap-y-10 max-w-5xl">
-
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>My car won't start.<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
-            Usually the battery or the alternator. Sometimes just a loose earth strap or a dodgy starter. We'll know what it is within 15 minutes of turning up.
-          </p>
+      <!-- FEATURED scenario with workshop scene -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 mb-10 md:mb-14">
+        <div class="grid md:grid-cols-5">
+          <!-- Image: takes 3/5 on desktop, full width on mobile -->
+          <div class="md:col-span-3 relative aspect-[16/10] md:aspect-auto md:min-h-[360px]">
+            <img src="/assets/workshop-scene.webp" alt="Rockets Auto Electrics workshop" class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <!-- Text: 2/5 on desktop -->
+          <div class="md:col-span-2 p-6 md:p-10 flex flex-col justify-center">
+            <p class="uppercase tracking-widest text-brand-cyan font-bold text-xs mb-3">Most common call</p>
+            <h3 class="text-2xl md:text-3xl font-black text-brand-navy mb-4 leading-tight">
+              "My car won't start."
+            </h3>
+            <p class="text-slate-600 text-lg leading-relaxed">
+              Usually the battery or the alternator. Sometimes just a loose earth strap or a dodgy starter. We'll know what it is within 15 minutes of turning up.
+            </p>
+          </div>
         </div>
+      </div>
 
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>My A/C's blowing hot.<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
+      <!-- The other scenarios: cleaner compact list, single column, divider lines between -->
+      <div class="max-w-4xl divide-y divide-slate-200 border-y border-slate-200">
+
+        <div class="py-6 md:py-7 md:grid md:grid-cols-5 md:gap-8">
+          <h3 class="md:col-span-2 text-lg md:text-xl font-black text-brand-navy mb-2 md:mb-0 leading-snug">
+            "My A/C's blowing hot."
+          </h3>
+          <p class="md:col-span-3 text-slate-600 leading-relaxed">
             Regas first to check pressures. If it's leaking we'll find it. If the compressor's gone, we'll replace it. ARCtick licensed to handle the gas the legal way.
           </p>
         </div>
 
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>I want a dual battery setup for the 4WD.<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
+        <div class="py-6 md:py-7 md:grid md:grid-cols-5 md:gap-8">
+          <h3 class="md:col-span-2 text-lg md:text-xl font-black text-brand-navy mb-2 md:mb-0 leading-snug">
+            "I want a dual battery setup for the 4WD."
+          </h3>
+          <p class="md:col-span-3 text-slate-600 leading-relaxed">
             Popular one. Lead acid or lithium, DC-DC charger, maybe solar on the roof. We spec it for your rig and how long you want to stay off-grid.
           </p>
         </div>
 
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>Check engine light's nagging me.<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
+        <div class="py-6 md:py-7 md:grid md:grid-cols-5 md:gap-8">
+          <h3 class="md:col-span-2 text-lg md:text-xl font-black text-brand-navy mb-2 md:mb-0 leading-snug">
+            "Check engine light's nagging me."
+          </h3>
+          <p class="md:col-span-3 text-slate-600 leading-relaxed">
             Scan tool job. We've got coverage for pretty much every make in the last 20 years. We'll tell you straight if it's serious or just the O2 sensor gone again.
           </p>
         </div>
 
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>I've bought a light bar / UHF / reverse camera. Can you fit it?<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
-            Yep. Turn up with the gear, we'll wire it in proper — fused feeds, heat-shrink, tidy loom work. No dodgy scotch locks.
+        <div class="py-6 md:py-7 md:grid md:grid-cols-5 md:gap-8">
+          <h3 class="md:col-span-2 text-lg md:text-xl font-black text-brand-navy mb-2 md:mb-0 leading-snug">
+            "I've bought a light bar. Can you fit it?"
+          </h3>
+          <p class="md:col-span-3 text-slate-600 leading-relaxed">
+            Yep. Same story for UHFs, reverse cameras, brake controllers. Turn up with the gear, we'll wire it in proper. Fused feeds, heat-shrink, tidy loom work. No dodgy scotch locks.
           </p>
         </div>
 
-        <div>
-          <p class="text-xl md:text-2xl font-black text-brand-navy mb-2 leading-snug">
-            <span class="text-brand-cyan">"</span>Got a truck / fleet vehicle / piece of earthworks gear playing up.<span class="text-brand-cyan">"</span>
-          </p>
-          <p class="text-slate-600 leading-relaxed">
+        <div class="py-6 md:py-7 md:grid md:grid-cols-5 md:gap-8">
+          <h3 class="md:col-span-2 text-lg md:text-xl font-black text-brand-navy mb-2 md:mb-0 leading-snug">
+            "Got a truck / earthworks gear playing up."
+          </h3>
+          <p class="md:col-span-3 text-slate-600 leading-relaxed">
             We come to site. Cement mixers, graders, prime movers, fleet utes. If it runs diesel and has wires, we've probably seen worse.
           </p>
         </div>
