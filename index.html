@@ -106,9 +106,14 @@
       <a href="/" class="shrink-0">
         <img src="/assets/logo-horizontal.webp" alt="Rockets Auto Electrics &amp; Air Conditioning" class="h-12 md:h-16 w-auto drop-shadow-lg" />
       </a>
+      <!-- Desktop: full phone button with number -->
       <a href="tel:0411577599" class="hidden md:inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur border border-white/20 text-white font-semibold px-5 py-3 rounded-lg transition">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5 text-brand-amber"><path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15c-7.18 0-13-5.82-13-13V3.5z" clip-rule="evenodd" /></svg>
         <span>0411 577 599</span>
+      </a>
+      <!-- Mobile: tap-to-call icon (number lives in sticky bottom bar + hero call button) -->
+      <a href="tel:0411577599" aria-label="Call Rockets Auto Electrics" class="md:hidden inline-flex items-center justify-center w-12 h-12 bg-brand-amber hover:bg-amber-400 text-brand-navy rounded-full transition shadow-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15c-7.18 0-13-5.82-13-13V3.5z" clip-rule="evenodd" /></svg>
       </a>
     </div>
   </header>
@@ -121,8 +126,8 @@
          Desktop shows the full scene with ute on the right. -->
     <div class="absolute inset-0 -z-10">
       <img src="/assets/hero-ute.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-[72%_center] md:object-right" />
-      <!-- Mobile: heavy navy at the top (readable headline), fades way down so ute signage reads clearly in the lower half -->
-      <div class="absolute inset-0 md:hidden" style="background: linear-gradient(to bottom, rgba(15,34,53,0.95) 0%, rgba(15,34,53,0.88) 25%, rgba(15,34,53,0.55) 55%, rgba(15,34,53,0.15) 80%, rgba(15,34,53,0.35) 100%);"></div>
+      <!-- Mobile: strong overlay everywhere text sits (top + bottom), only a peek of ute in the middle band -->
+      <div class="absolute inset-0 md:hidden" style="background: linear-gradient(to bottom, rgba(15,34,53,0.95) 0%, rgba(15,34,53,0.88) 30%, rgba(15,34,53,0.60) 55%, rgba(15,34,53,0.85) 75%, rgba(15,34,53,0.95) 100%);"></div>
       <!-- Desktop: horizontal gradient, dark on left for text, transparent right for ute -->
       <div class="absolute inset-0 hidden md:block bg-gradient-to-r from-brand-navy via-brand-navy/50 to-transparent"></div>
     </div>
@@ -155,18 +160,17 @@
         </p>
 
         <!-- CTAs.
-             Mobile: "Get a quick quote" is the primary amber button (call lives in the sticky bottom bar).
-             Desktop: both buttons inline, "Call" is the primary amber. -->
+             Mobile: primary amber "Call Rod" + secondary "Quote". Sticky bottom bar still shows the full number.
+             Desktop: primary amber "Call 0411 577 599" + secondary "Quote". -->
         <div class="flex flex-col sm:flex-row gap-3 mb-10">
-          <!-- Call button (desktop only — mobile uses the sticky bottom bar) -->
-          <a href="tel:0411577599" class="hidden md:inline-flex items-center justify-center gap-3 bg-brand-amber hover:bg-amber-400 text-brand-navy font-bold text-lg px-7 py-4 rounded-xl transition shadow-2xl shadow-brand-amber/20">
+          <!-- Primary call button (different label on mobile vs desktop to avoid number duplication with sticky bar) -->
+          <a href="tel:0411577599" class="inline-flex items-center justify-center gap-3 bg-brand-amber hover:bg-amber-400 text-brand-navy font-bold text-lg px-7 py-4 rounded-xl transition shadow-2xl shadow-brand-amber/20">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-6 h-6"><path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15c-7.18 0-13-5.82-13-13V3.5z" clip-rule="evenodd" /></svg>
-            Call 0411 577 599
+            <span class="md:hidden">Call Rod Now</span>
+            <span class="hidden md:inline">Call 0411 577 599</span>
           </a>
-          <!-- Quote button — amber on mobile (primary), outlined on desktop (secondary) -->
-          <a href="#contact" class="inline-flex items-center justify-center gap-2 font-semibold text-lg px-7 py-4 rounded-xl transition
-                                    bg-brand-amber hover:bg-amber-400 text-brand-navy font-bold shadow-2xl shadow-brand-amber/20
-                                    md:bg-white/10 md:hover:bg-white/20 md:backdrop-blur md:border md:border-white/30 md:text-white md:font-semibold md:shadow-none">
+          <!-- Quote button -->
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 font-semibold text-lg px-7 py-4 rounded-xl transition bg-white/10 hover:bg-white/20 backdrop-blur border border-white/30 text-white">
             Get a quick quote
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
           </a>
@@ -212,8 +216,8 @@
 
         <!-- 1. Auto Electrical -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/service-alternator.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/service-alternator.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
           <h3 class="text-xl font-black mb-2">Auto Electrical</h3>
           <p class="text-slate-600 leading-relaxed">
@@ -223,8 +227,8 @@
 
         <!-- 2. Air Conditioning -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/service-aircon.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/service-aircon.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
           <h3 class="text-xl font-black mb-2">Air Conditioning</h3>
           <p class="text-slate-600 leading-relaxed">
@@ -234,8 +238,8 @@
 
         <!-- 3. Dual Battery + Solar -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/service-dual-battery.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/service-dual-battery.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
           <h3 class="text-xl font-black mb-2">Dual Battery + Solar</h3>
           <p class="text-slate-600 leading-relaxed">
@@ -245,8 +249,8 @@
 
         <!-- 4. Diagnostics -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/service-scan-tool.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/service-scan-tool.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
           <h3 class="text-xl font-black mb-2">Diagnostics</h3>
           <p class="text-slate-600 leading-relaxed">
@@ -256,8 +260,8 @@
 
         <!-- 5. 4WD Accessories -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/service-light-bar.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/service-light-bar.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
           <h3 class="text-xl font-black mb-2">4WD Accessories</h3>
           <p class="text-slate-600 leading-relaxed">
@@ -267,12 +271,12 @@
 
         <!-- 6. Trucks & Heavy Vehicles -->
         <div class="group bg-white rounded-2xl p-6 md:p-7 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brand-cyan/40 transition-all duration-200 hover:-translate-y-1">
-          <div class="w-20 h-20 md:w-24 md:h-24 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
-            <img src="/assets/icons/vehicle-truck.webp" alt="" class="w-14 h-14 md:w-16 md:h-16 object-contain" />
+          <div class="w-24 h-24 md:w-28 md:h-28 mb-5 flex items-center justify-center bg-brand-cream rounded-2xl">
+            <img src="/assets/icons/vehicle-truck.webp" alt="" class="w-18 h-18 md:w-20 md:h-20 object-contain" style="width:4.5rem;height:4.5rem;" />
           </div>
-          <h3 class="text-xl font-black mb-2">Trucks &amp; Heavy Vehicles</h3>
+          <h3 class="text-xl font-black mb-2">Trucks &amp; Heavy Machinery</h3>
           <p class="text-slate-600 leading-relaxed">
-            Prime movers, earthworks gear, fleet vehicles. Flat battery in the paddock to a full rebuild.
+            Cement trucks, prime movers, excavators, graders, fleet utes. Flat battery in the paddock to a full rebuild.
           </p>
         </div>
       </div>
