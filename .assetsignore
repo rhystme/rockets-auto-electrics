@@ -5,11 +5,13 @@
 .wrangler/
 .github/
 node_modules/
+src/
 .assetsignore
 .gitignore
 wrangler.toml
 package.json
 package-lock.json
+schema.sql
 README.md
 .env
 .env.*

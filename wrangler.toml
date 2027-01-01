@@ -1,7 +1,16 @@
 name = "rockets-auto-electrics"
 compatibility_date = "2025-12-01"
+main = "src/worker.js"
 
-# Static site — no Worker code, just serve the files in this directory
+# Static site files — served when the Worker doesn't match a route
 [assets]
 directory = "./"
+binding = "ASSETS"
 not_found_handling = "none"
+run_worker_first = true  # Worker sees every request; falls through to assets if no route matches
+
+# D1 database for questionnaire submissions
+[[d1_databases]]
+binding = "DB"
+database_name = "rockets-submissions"
+database_id = "fb26330d-35bc-4d3a-8f80-22b98979aa2a"
