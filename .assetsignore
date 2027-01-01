@@ -1,0 +1,18 @@
+# Files to exclude from the static asset upload
+# (anything matched here is NOT served from the Worker)
+
+.git/
+.wrangler/
+.github/
+node_modules/
+.assetsignore
+.gitignore
+wrangler.toml
+package.json
+package-lock.json
+README.md
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
