@@ -1,5 +1,5 @@
 /**
- * Rockets Auto Electrics — minimal backend
+ * Rockets Auto Electrics, minimal backend
  * Routes:
  *   POST /submit      → save questionnaire answers to D1
  *   GET  /admin       → list all submissions (basic auth)
@@ -30,7 +30,7 @@ export default {
 };
 
 // ---------------------------------------------------------------------------
-// POST /submit — save questionnaire answer
+// POST /submit, save questionnaire answer
 // ---------------------------------------------------------------------------
 
 async function handleSubmit(request, env) {
@@ -63,7 +63,7 @@ async function handleSubmit(request, env) {
 }
 
 // ---------------------------------------------------------------------------
-// GET /admin — list submissions
+// GET /admin, list submissions
 // ---------------------------------------------------------------------------
 
 async function handleAdminList(request, env) {
@@ -79,9 +79,9 @@ async function handleAdminList(request, env) {
     <tr>
       <td class="num">#${r.id}</td>
       <td>${escapeHtml(r.created_at)}</td>
-      <td>${escapeHtml(r.filled_by || '—')}</td>
-      <td>${escapeHtml(r.email || '—')}</td>
-      <td>${escapeHtml(r.phone || '—')}</td>
+      <td>${escapeHtml(r.filled_by || '-')}</td>
+      <td>${escapeHtml(r.email || '-')}</td>
+      <td>${escapeHtml(r.phone || '-')}</td>
       <td><a href="/admin/${r.id}">View →</a></td>
     </tr>
   `).join('');
@@ -91,14 +91,14 @@ async function handleAdminList(request, env) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rockets — Submissions</title>
+  <title>Rockets. Submissions</title>
   <meta name="robots" content="noindex, nofollow" />
   <style>${ADMIN_CSS}</style>
 </head>
 <body>
   <header class="admin-header">
     <div>
-      <h1>Rockets — Questionnaire submissions</h1>
+      <h1>Rockets. Questionnaire submissions</h1>
       <p class="muted">${(results || []).length} submission${(results || []).length === 1 ? '' : 's'}</p>
     </div>
     <a href="/" class="btn-ghost">← Back to site</a>
@@ -118,7 +118,7 @@ async function handleAdminList(request, env) {
 }
 
 // ---------------------------------------------------------------------------
-// GET /admin/:id — detail view
+// GET /admin/:id, detail view
 // ---------------------------------------------------------------------------
 
 async function handleAdminDetail(request, env, id) {
@@ -149,7 +149,7 @@ async function handleAdminDetail(request, env, id) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Submission #${id} — Rockets</title>
+  <title>Submission #${id}. Rockets</title>
   <meta name="robots" content="noindex, nofollow" />
   <style>${ADMIN_CSS}</style>
 </head>

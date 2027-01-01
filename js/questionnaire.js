@@ -1,5 +1,5 @@
 /**
- * Rockets Auto Electrics — questionnaire logic
+ * Rockets Auto Electrics, questionnaire logic
  * - Multi-section navigation
  * - Autosave to localStorage (so Rod can close the tab and come back)
  * - Submit to Formspree (endpoint configured in <form action>)
@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
       autosaveLabel.classList.add('saved');
       autosaveLabel.textContent = 'Saved locally';
       setTimeout(() => autosaveLabel.classList.remove('saved'), 1500);
-    } catch (e) { /* storage full or disabled — ignore */ }
+    } catch (e) { /* storage full or disabled, ignore */ }
   }
 
   function loadState() {
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
         throw new Error(body?.error || 'Submission failed');
       }
     } catch (err) {
-      alert("Couldn't send the form — " + err.message + "\n\nYour answers are still saved. Please try again, or email them through to rhys@transportme.com.au");
+      alert("Couldn't send the form, " + err.message + "\n\nYour answers are still saved. Please try again, or email them through to rhys@transportme.com.au");
       submitBtn.disabled = false;
       submitBtn.textContent = 'Send to the web team →';
     }
